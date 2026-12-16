@@ -14,7 +14,7 @@
   --color-accent: var(--accent);
   --color-success: var(--success);
   --color-warning: var(--warning);
-  --color-danger: var(--danger, var(--error));
+  --color-danger: var(--danger);
   --font-display: "Fraunces", serif;
 }
 
@@ -48,10 +48,12 @@
   }
 }
 
-body,
-#root {
-  margin: 0;
-  overflow: hidden;
-  background: var(--paper);
-  color: var(--ink);
+@layer base {
+  body,
+  #root {
+    margin: 0;
+    overflow: hidden;
+    background: var(--paper);
+    color: var(--ink);
+  }
 }
